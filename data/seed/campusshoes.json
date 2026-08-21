@@ -1,0 +1,97 @@
+{
+  "username": "campusshoes",
+  "full_name": "Campus Activewear",
+  "biography": "Campus | India's sports footwear brand",
+  "external_url": "campusshoes.com",
+  "followers": 486000,
+  "following": 88,
+  "media_count": 1750,
+  "is_business": true,
+  "ig_category": "sportswear",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "campusshoes_0",
+      "caption": "New running silhouette drop",
+      "hashtags": [
+        "campus",
+        "running"
+      ],
+      "mentions": [],
+      "likes": 5200,
+      "comments": 61,
+      "posted_at": "2026-08-18T08:13:26.550685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "campusshoes_1",
+      "caption": "Campus x athlete carousel",
+      "hashtags": [
+        "campusshoes"
+      ],
+      "mentions": [],
+      "likes": 2900,
+      "comments": 33,
+      "posted_at": "2026-08-11T08:13:26.550685",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "campusshoes_2",
+      "caption": "Festive campaign film",
+      "hashtags": [
+        "campus",
+        "festive"
+      ],
+      "mentions": [],
+      "likes": 7800,
+      "comments": 104,
+      "posted_at": "2026-08-04T08:13:26.550685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "campusshoes_3",
+      "caption": "Sneaker styling guide",
+      "hashtags": [
+        "campus",
+        "sneakers"
+      ],
+      "mentions": [],
+      "likes": 2100,
+      "comments": 24,
+      "posted_at": "2026-07-25T08:13:26.550685",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "campusshoes_4",
+      "caption": "Gym collection reel",
+      "hashtags": [
+        "campus",
+        "activewear"
+      ],
+      "mentions": [],
+      "likes": 4600,
+      "comments": 55,
+      "posted_at": "2026-07-18T08:13:26.550685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.550685"
+}

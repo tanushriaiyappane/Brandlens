@@ -1,0 +1,93 @@
+{
+  "username": "sephora",
+  "full_name": "Sephora",
+  "biography": "Sephora | We Belong to Something Beautiful",
+  "external_url": null,
+  "followers": 22600000,
+  "following": 1066,
+  "media_count": 8877,
+  "is_business": true,
+  "ig_category": "beauty",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "sephora_0",
+      "caption": "Olive Young K-beauty first look teaser",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 2644,
+      "comments": 5,
+      "posted_at": "2026-08-16T08:13:26.537028",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "sephora_1",
+      "caption": "Olive Young now at Sephora street stunt",
+      "hashtags": [
+        "OliveYoungKBeautyEdit",
+        "OliveYoungXSephora",
+        "OliveYoungGlobal"
+      ],
+      "mentions": [],
+      "likes": 4572,
+      "comments": 0,
+      "posted_at": "2026-08-15T08:13:26.537028",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "sephora_2",
+      "caption": "Olive Young Korea number 1 beauty store reveal countdown",
+      "hashtags": [
+        "oliveyoungkbeautyedit",
+        "oliveyoungxsephora",
+        "oliveyoungglobal"
+      ],
+      "mentions": [],
+      "likes": 3646,
+      "comments": 3,
+      "posted_at": "2026-08-17T08:13:26.537028",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "sephora_3",
+      "caption": "INNBEAUTY PROJECT Extreme Cleanse mascara test",
+      "hashtags": [
+        "SephoraSquad"
+      ],
+      "mentions": [],
+      "likes": 581,
+      "comments": 0,
+      "posted_at": "2026-08-16T08:13:26.537028",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "sephora_4",
+      "caption": "Olive Young just landed from Seoul baggage claim",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 1750,
+      "comments": 0,
+      "posted_at": "2026-08-16T08:13:26.537028",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.537028"
+}

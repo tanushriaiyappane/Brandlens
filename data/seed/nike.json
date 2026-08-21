@@ -1,0 +1,83 @@
+{
+  "username": "nike",
+  "full_name": "Nike",
+  "biography": "Nike | Just Do It. | One Bowerman Dr, Beaverton, Oregon 97005",
+  "external_url": "empli.fi/nike",
+  "followers": 291000000,
+  "following": 263,
+  "media_count": 1668,
+  "is_business": true,
+  "ig_category": "sportswear",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "nike_0",
+      "caption": "Diana Taurasi number retired Phoenix Mercury tribute",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 71500,
+      "comments": 5,
+      "posted_at": "2026-08-17T08:13:26.534992",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nike_1",
+      "caption": "Ja Morant Ja 4 Nightmare shoe launch",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 46600,
+      "comments": 5,
+      "posted_at": "2026-08-11T08:13:26.534992",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nike_2",
+      "caption": "The game looks different basketball campaign",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 200000,
+      "comments": 5,
+      "posted_at": "2026-07-31T08:13:26.534992",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nike_3",
+      "caption": "Nike Studio Fleece style feature carousel",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 990000,
+      "comments": 0,
+      "posted_at": "2026-07-30T08:13:26.534992",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nike_4",
+      "caption": "Aero-FIT air conditioning for athletes launch",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 18100,
+      "comments": 4,
+      "posted_at": "2026-07-23T08:13:26.534992",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.534992"
+}

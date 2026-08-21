@@ -1,0 +1,95 @@
+{
+  "username": "zomato",
+  "full_name": "Zomato",
+  "biography": "Zomato | Better food for more people",
+  "external_url": "zomato.com",
+  "followers": 2300000,
+  "following": 180,
+  "media_count": 4900,
+  "is_business": true,
+  "ig_category": "food",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "zomato_0",
+      "caption": "Signature meme post",
+      "hashtags": [
+        "zomato"
+      ],
+      "mentions": [],
+      "likes": 18000,
+      "comments": 460,
+      "posted_at": "2026-08-19T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "zomato_1",
+      "caption": "Food trend carousel",
+      "hashtags": [
+        "zomato",
+        "foodie"
+      ],
+      "mentions": [],
+      "likes": 9200,
+      "comments": 240,
+      "posted_at": "2026-08-15T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "zomato_2",
+      "caption": "Viral brand moment",
+      "hashtags": [
+        "zomato"
+      ],
+      "mentions": [],
+      "likes": 27000,
+      "comments": 690,
+      "posted_at": "2026-08-09T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "zomato_3",
+      "caption": "Restaurant feature",
+      "hashtags": [
+        "zomato"
+      ],
+      "mentions": [],
+      "likes": 6800,
+      "comments": 170,
+      "posted_at": "2026-08-02T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "zomato_4",
+      "caption": "Late night cravings reel",
+      "hashtags": [
+        "zomato",
+        "latenight"
+      ],
+      "mentions": [],
+      "likes": 16000,
+      "comments": 410,
+      "posted_at": "2026-07-25T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.559953"
+}

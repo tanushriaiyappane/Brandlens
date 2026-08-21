@@ -1,0 +1,98 @@
+{
+  "username": "cookdtv",
+  "full_name": "Cookd",
+  "biography": "Cookd | Kitchen/cooking | The only All-in-1 Masalas | @lifeatcookd",
+  "external_url": null,
+  "followers": 2100000,
+  "following": 23,
+  "media_count": 4103,
+  "is_business": true,
+  "ig_category": "food",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "cookdtv_0",
+      "caption": "Rava Kesari one tumbler easy recipe method",
+      "hashtags": [
+        "Cookd",
+        "ravakesari"
+      ],
+      "mentions": [],
+      "likes": 776,
+      "comments": 4,
+      "posted_at": "2026-08-20T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "cookdtv_1",
+      "caption": "Onam Kumbilappam Kerala favourite POV",
+      "hashtags": [
+        "Cookd",
+        "kumbilappam"
+      ],
+      "mentions": [],
+      "likes": 3409,
+      "comments": 4,
+      "posted_at": "2026-08-20T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "cookdtv_2",
+      "caption": "Non-stick pan hack Sappa Matter Bro",
+      "hashtags": [
+        "sappamatterbro"
+      ],
+      "mentions": [],
+      "likes": 1133,
+      "comments": 3,
+      "posted_at": "2026-08-20T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "cookdtv_3",
+      "caption": "Kongunadu special Vetrilai Poondu Sadham recipe",
+      "hashtags": [
+        "kongunadu",
+        "Cookd"
+      ],
+      "mentions": [],
+      "likes": 9276,
+      "comments": 4,
+      "posted_at": "2026-08-16T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "cookdtv_4",
+      "caption": "Peerkangai skin chutney recipe reveal",
+      "hashtags": [
+        "peerkangaitholchutney",
+        "cookd",
+        "cooking"
+      ],
+      "mentions": [],
+      "likes": 1394,
+      "comments": 4,
+      "posted_at": "2026-08-20T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.530313"
+}

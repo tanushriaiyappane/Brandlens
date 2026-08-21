@@ -1,0 +1,110 @@
+{
+  "username": "thelegendsaravanastores",
+  "full_name": "The Legend Saravana Stores",
+  "biography": "The Legend Saravana Stores | Bramandamana experience awaits for you! | Locations: Padi | T.Nagar",
+  "external_url": null,
+  "followers": 484000,
+  "following": 3,
+  "media_count": 1604,
+  "is_business": true,
+  "ig_category": "apparel",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "thelegendsaravanastores_0",
+      "caption": "Aadi Sale massive offers T Nagar Padi",
+      "hashtags": [
+        "TheLegendSaravanaStores",
+        "AadiSale",
+        "1Plus1Offer",
+        "SaleAlert"
+      ],
+      "mentions": [],
+      "likes": 28700,
+      "comments": 4,
+      "posted_at": "2026-07-24T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "thelegendsaravanastores_1",
+      "caption": "Aadi shopping with Machaan campaign",
+      "hashtags": [
+        "TheLegendSaravanaStores",
+        "AadiShopping",
+        "AadiOffers",
+        "Machaan",
+        "AadiShoppingWithMachaan"
+      ],
+      "mentions": [],
+      "likes": 278,
+      "comments": 1,
+      "posted_at": "2026-08-20T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "thelegendsaravanastores_2",
+      "caption": "Varalakshmi Vratham blouse collection",
+      "hashtags": [
+        "TheLegendSaravanaStores",
+        "VaralakshmiVratham",
+        "BlouseCollection",
+        "FestiveCollection",
+        "TraditionalWear"
+      ],
+      "mentions": [],
+      "likes": 77,
+      "comments": 1,
+      "posted_at": "2026-08-19T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "thelegendsaravanastores_3",
+      "caption": "Varalakshmi Silver Pooja Set collection",
+      "hashtags": [
+        "TheLegendSaravanaStores",
+        "VaralakshmiVratham",
+        "VaralakshmiPooja",
+        "SilverCollection"
+      ],
+      "mentions": [],
+      "likes": 149,
+      "comments": 0,
+      "posted_at": "2026-08-17T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "thelegendsaravanastores_4",
+      "caption": "Thaai Maaman Seer jewellery tradition collab",
+      "hashtags": [
+        "TheLegendSaravanaStores",
+        "ThaaiMaamanSeer",
+        "JewelleryCollections",
+        "AadiOfferSale"
+      ],
+      "mentions": [],
+      "likes": 109,
+      "comments": 0,
+      "posted_at": "2026-08-12T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.527106"
+}

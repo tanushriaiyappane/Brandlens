@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FAF8F5;
+  --color-ink: #17150F;
+  --color-muted: #6B6559;
+  --color-line: #E3DED4;
+  --color-accent: #B4541E;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  margin: 0;
+}
+
+.font-display { font-family: var(--font-display); }

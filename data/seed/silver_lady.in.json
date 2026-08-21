@@ -1,0 +1,98 @@
+{
+  "username": "silver_lady.in",
+  "full_name": "Silver Lady",
+  "biography": "Silver_lady | By @dr.anishma.j | Adyar, VR Chennai, Velachery, RS Puram CBE, Langval mall, Palarivattom | WHATSAPP 9995275036 | UNBOXING VIDEO MUST | NO RETURN/EXCHANGE",
+  "external_url": null,
+  "followers": 419000,
+  "following": 74,
+  "media_count": 6032,
+  "is_business": true,
+  "ig_category": "apparel",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "silver_lady.in_0",
+      "caption": "Silver Lady boutique shopping VR Chennai collab",
+      "hashtags": [
+        "shopping",
+        "salwarsuitsforwomen",
+        "kurti",
+        "ethnicindianwear",
+        "sarees",
+        "customisationavailable",
+        "chennai",
+        "vrchennai",
+        "silverladyboutique",
+        "collab"
+      ],
+      "mentions": [],
+      "likes": 26500,
+      "comments": 3,
+      "posted_at": "2025-05-23T08:13:26.524685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "silver_lady.in_1",
+      "caption": "RS Puram Coimbatore store grand opening",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 1569,
+      "comments": 4,
+      "posted_at": "2025-07-11T08:13:26.524685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": "tagged"
+    },
+    {
+      "shortcode": "silver_lady.in_2",
+      "caption": "Designer boutique Diwali collection VR Mall collab",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 12700,
+      "comments": 0,
+      "posted_at": "2025-10-07T08:13:26.524685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": "tagged"
+    },
+    {
+      "shortcode": "silver_lady.in_3",
+      "caption": "5000 rupee SILVERLADY budget shopping challenge",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 84,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.524685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": "tagged"
+    },
+    {
+      "shortcode": "silver_lady.in_4",
+      "caption": "Velachery shop haul with friend",
+      "hashtags": [
+        "tamilvlogs",
+        "schoolfriends",
+        "funwithfriends"
+      ],
+      "mentions": [],
+      "likes": 333,
+      "comments": 2,
+      "posted_at": "2026-08-14T08:13:26.524685",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.524685"
+}

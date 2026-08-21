@@ -1,0 +1,95 @@
+{
+  "username": "smvec_official",
+  "full_name": "Sri Manakula Vinayagar Engineering College",
+  "biography": "Sri Manakula Vinayagar Engineering College | Innovating Minds, Building Futures | 4-star rating from IIC-MHRD | 90% placement for students | No.1 Engineering College in Puducherry",
+  "external_url": null,
+  "followers": 17200,
+  "following": 3,
+  "media_count": 699,
+  "is_business": true,
+  "ig_category": "education",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "smvec_official_0",
+      "caption": "Engineering Era admissions 2026-27 legacy NAAC A grade",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 56,
+      "comments": 0,
+      "posted_at": "2026-04-03T08:13:26.517982",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "smvec_official_1",
+      "caption": "Engineering student car project admissions campaign",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 106,
+      "comments": 0,
+      "posted_at": "2026-04-03T08:13:26.517982",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "smvec_official_2",
+      "caption": "Admissions open 2026-27 signup illustration",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 58,
+      "comments": 2,
+      "posted_at": "2026-04-03T08:13:26.517982",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "smvec_official_3",
+      "caption": "Once More movie team campus visit Arun Das",
+      "hashtags": [
+        "OnceMore",
+        "OnceMoreAtSMVEC",
+        "SMVEC",
+        "MovieTeam",
+        "CampusEvent"
+      ],
+      "mentions": [],
+      "likes": 1384,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.517982",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "smvec_official_4",
+      "caption": "Once More movie team campus visit carousel Arun Das",
+      "hashtags": [
+        "OnceMore",
+        "OnceMoreAtSMVEC",
+        "SMVEC",
+        "MovieTeam",
+        "CampusEvent"
+      ],
+      "mentions": [],
+      "likes": 1766,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.517982",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.517982"
+}

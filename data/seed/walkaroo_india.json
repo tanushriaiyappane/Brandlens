@@ -1,0 +1,97 @@
+{
+  "username": "walkaroo_india",
+  "full_name": "Walkaroo",
+  "biography": "Walkaroo | Footwear for every step | Made in India",
+  "external_url": null,
+  "followers": 118000,
+  "following": 12,
+  "media_count": 640,
+  "is_business": true,
+  "ig_category": "sportswear",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "walkaroo_india_0",
+      "caption": "Monsoon collection launch",
+      "hashtags": [
+        "walkaroo",
+        "footwear"
+      ],
+      "mentions": [],
+      "likes": 1100,
+      "comments": 14,
+      "posted_at": "2026-08-15T08:13:26.546347",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "walkaroo_india_1",
+      "caption": "Sports shoe range carousel",
+      "hashtags": [
+        "walkaroo",
+        "sports"
+      ],
+      "mentions": [],
+      "likes": 620,
+      "comments": 8,
+      "posted_at": "2026-08-05T08:13:26.546347",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "walkaroo_india_2",
+      "caption": "Festive offer campaign",
+      "hashtags": [
+        "walkaroo",
+        "festivesale"
+      ],
+      "mentions": [],
+      "likes": 1900,
+      "comments": 27,
+      "posted_at": "2026-07-28T08:13:26.546347",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "walkaroo_india_3",
+      "caption": "Store locator announcement",
+      "hashtags": [
+        "walkaroo"
+      ],
+      "mentions": [],
+      "likes": 480,
+      "comments": 5,
+      "posted_at": "2026-07-17T08:13:26.546347",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "walkaroo_india_4",
+      "caption": "Comfort range feature",
+      "hashtags": [
+        "walkaroo",
+        "comfort"
+      ],
+      "mentions": [],
+      "likes": 1400,
+      "comments": 19,
+      "posted_at": "2026-07-08T08:13:26.546347",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.546347"
+}

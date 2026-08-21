@@ -1,0 +1,94 @@
+{
+  "username": "myzudio",
+  "full_name": "Zudio",
+  "biography": "Zudio | The Official Page of What's In | For all things beauty @myzudiobeauty",
+  "external_url": null,
+  "followers": 1200000,
+  "following": 2,
+  "media_count": 962,
+  "is_business": true,
+  "ig_category": "apparel",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "myzudio_0",
+      "caption": "Onam edit collection in stores tomorrow",
+      "hashtags": [
+        "myzudio"
+      ],
+      "mentions": [],
+      "likes": 999,
+      "comments": 3,
+      "posted_at": "2026-08-20T08:13:26.527106",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "myzudio_1",
+      "caption": "Zudio sale haul winners announcement",
+      "hashtags": [
+        "zudiosalehaul",
+        "myzudio"
+      ],
+      "mentions": [],
+      "likes": 803,
+      "comments": 3,
+      "posted_at": "2026-08-19T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "myzudio_2",
+      "caption": "New in not for long store showcase",
+      "hashtags": [
+        "myzudio"
+      ],
+      "mentions": [],
+      "likes": 2110,
+      "comments": 4,
+      "posted_at": "2026-08-20T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "myzudio_3",
+      "caption": "Freedom looks better with a deal 299 or less",
+      "hashtags": [
+        "myzudio"
+      ],
+      "mentions": [],
+      "likes": 406,
+      "comments": 4,
+      "posted_at": "2026-08-20T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "myzudio_4",
+      "caption": "POV 299 or less wardrobe unlock sale",
+      "hashtags": [
+        "myzudio"
+      ],
+      "mentions": [],
+      "likes": 6559,
+      "comments": 3,
+      "posted_at": "2026-08-20T08:13:26.527106",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.527106"
+}

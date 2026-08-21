@@ -1,0 +1,98 @@
+{
+  "username": "one8",
+  "full_name": "One8 by Virat Kohli",
+  "biography": "One8 | By Virat Kohli | Performance meets style",
+  "external_url": "one8.com",
+  "followers": 312000,
+  "following": 34,
+  "media_count": 890,
+  "is_business": true,
+  "ig_category": "sportswear",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "one8_0",
+      "caption": "New drop with Virat",
+      "hashtags": [
+        "one8",
+        "viratkohli"
+      ],
+      "mentions": [],
+      "likes": 8900,
+      "comments": 120,
+      "posted_at": "2026-08-16T08:13:26.546347",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "one8_1",
+      "caption": "Training essentials carousel",
+      "hashtags": [
+        "one8",
+        "fitness"
+      ],
+      "mentions": [],
+      "likes": 4200,
+      "comments": 68,
+      "posted_at": "2026-08-09T08:13:26.546347",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "one8_2",
+      "caption": "Campaign film behind the scenes",
+      "hashtags": [
+        "one8",
+        "viratkohli"
+      ],
+      "mentions": [],
+      "likes": 12400,
+      "comments": 210,
+      "posted_at": "2026-08-01T08:13:26.546347",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "one8_3",
+      "caption": "Footwear collection feature",
+      "hashtags": [
+        "one8",
+        "sneakers"
+      ],
+      "mentions": [],
+      "likes": 3100,
+      "comments": 44,
+      "posted_at": "2026-07-24T08:13:26.546347",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "one8_4",
+      "caption": "Athlete lifestyle reel",
+      "hashtags": [
+        "one8",
+        "performance"
+      ],
+      "mentions": [],
+      "likes": 6700,
+      "comments": 91,
+      "posted_at": "2026-07-16T08:13:26.546347",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.546347"
+}

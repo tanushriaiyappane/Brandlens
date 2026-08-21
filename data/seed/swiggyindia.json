@@ -1,0 +1,96 @@
+{
+  "username": "swiggyindia",
+  "full_name": "Swiggy",
+  "biography": "Swiggy | Anything, Anytime, Anywhere",
+  "external_url": "swiggy.com",
+  "followers": 1900000,
+  "following": 260,
+  "media_count": 5600,
+  "is_business": true,
+  "ig_category": "food",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "swiggyindia_0",
+      "caption": "Meme marketing reel",
+      "hashtags": [
+        "swiggy",
+        "foodie"
+      ],
+      "mentions": [],
+      "likes": 12000,
+      "comments": 340,
+      "posted_at": "2026-08-20T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "swiggyindia_1",
+      "caption": "Trending food carousel",
+      "hashtags": [
+        "swiggy"
+      ],
+      "mentions": [],
+      "likes": 7400,
+      "comments": 190,
+      "posted_at": "2026-08-17T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "swiggyindia_2",
+      "caption": "Viral campaign moment",
+      "hashtags": [
+        "swiggy",
+        "swiggyit"
+      ],
+      "mentions": [],
+      "likes": 21000,
+      "comments": 520,
+      "posted_at": "2026-08-12T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "swiggyindia_3",
+      "caption": "Restaurant partner spotlight",
+      "hashtags": [
+        "swiggy"
+      ],
+      "mentions": [],
+      "likes": 5900,
+      "comments": 140,
+      "posted_at": "2026-08-05T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "swiggyindia_4",
+      "caption": "Festive delivery reel",
+      "hashtags": [
+        "swiggy",
+        "festive"
+      ],
+      "mentions": [],
+      "likes": 14000,
+      "comments": 380,
+      "posted_at": "2026-07-30T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.559953"
+}

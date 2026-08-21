@@ -1,0 +1,97 @@
+{
+  "username": "anukriti.studio",
+  "full_name": "Anukriti Studio",
+  "biography": "Anukriti Studio | Kurti sets & Salwars | Premium Handpicked Indian wear | WhatsApp: 7019553162 | Video calling available on appointment | Email: anukritistudio@gmail.com",
+  "external_url": "wa.me/7019553162",
+  "followers": 18600,
+  "following": 35,
+  "media_count": 888,
+  "is_business": true,
+  "ig_category": "apparel",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "anukriti.studio_0",
+      "caption": "Latest collection launch photoshoot reveal",
+      "hashtags": [
+        "AnukritiStudio",
+        "NewCollection",
+        "FestiveEdit",
+        "FashionReel",
+        "BehindTheShoot",
+        "StyleWithAnukriti",
+        "IndianWear",
+        "BangaloreFashion"
+      ],
+      "mentions": [],
+      "likes": 574,
+      "comments": 1,
+      "posted_at": "2025-10-24T08:13:26.520692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": "tagged"
+    },
+    {
+      "shortcode": "anukriti.studio_1",
+      "caption": "Co-Ord set flat 20 percent off sale",
+      "hashtags": [
+        "AnukritiStudio",
+        "Flat20Off",
+        "CoOrdSets",
+        "SaleAlert",
+        "NewArrivals"
+      ],
+      "mentions": [],
+      "likes": 2,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.523543",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "anukriti.studio_2",
+      "caption": "Mul Chanderi collection new arrivals",
+      "hashtags": [
+        "NewArrivals",
+        "MulChanderi",
+        "AnukritiStudio",
+        "EthnicWear",
+        "ElegantStyle"
+      ],
+      "mentions": [],
+      "likes": 9,
+      "comments": 2,
+      "posted_at": "2026-08-20T08:13:26.523543",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "anukriti.studio_3",
+      "caption": "Pure Mul Cotton dress flat 20 percent off",
+      "hashtags": [
+        "AnukritiStudio",
+        "Flat20Off",
+        "MulCotton",
+        "CottonDress",
+        "NewArrival"
+      ],
+      "mentions": [],
+      "likes": 6,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.523543",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.520692"
+}

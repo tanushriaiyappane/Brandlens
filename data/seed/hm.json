@@ -1,0 +1,97 @@
+{
+  "username": "hm",
+  "full_name": "H&M",
+  "biography": "H&M | Fashion and quality at the best price",
+  "external_url": "hm.com",
+  "followers": 39000000,
+  "following": 420,
+  "media_count": 7200,
+  "is_business": true,
+  "ig_category": "apparel",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "hm_0",
+      "caption": "Seasonal collection film",
+      "hashtags": [
+        "hm",
+        "fashion"
+      ],
+      "mentions": [],
+      "likes": 14000,
+      "comments": 88,
+      "posted_at": "2026-08-18T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "hm_1",
+      "caption": "Style edit carousel",
+      "hashtags": [
+        "hm",
+        "style"
+      ],
+      "mentions": [],
+      "likes": 9200,
+      "comments": 51,
+      "posted_at": "2026-08-12T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "hm_2",
+      "caption": "Designer collab reveal",
+      "hashtags": [
+        "hm",
+        "collab"
+      ],
+      "mentions": [],
+      "likes": 22000,
+      "comments": 140,
+      "posted_at": "2026-08-05T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "hm_3",
+      "caption": "Conscious collection",
+      "hashtags": [
+        "hm",
+        "sustainable"
+      ],
+      "mentions": [],
+      "likes": 7100,
+      "comments": 39,
+      "posted_at": "2026-07-28T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "hm_4",
+      "caption": "Campaign behind the scenes",
+      "hashtags": [
+        "hm"
+      ],
+      "mentions": [],
+      "likes": 16000,
+      "comments": 97,
+      "posted_at": "2026-07-20T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.559953"
+}

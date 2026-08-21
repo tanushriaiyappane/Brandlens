@@ -1,0 +1,87 @@
+{
+  "username": "iitmadrasofficial",
+  "full_name": "IIT Madras",
+  "biography": "IIT Madras | Welcome to the official Instagram page of Indian Institute of Technology Madras (IITM). | Sardar Patel Road, Guindy, Chennai, India 600036",
+  "external_url": null,
+  "followers": 115000,
+  "following": 28,
+  "media_count": 4829,
+  "is_business": true,
+  "ig_category": "education",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "iitmadrasofficial_0",
+      "caption": "QS World University Rankings 2027 rank 170 announcement",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 1682,
+      "comments": 0,
+      "posted_at": "2026-06-18T08:13:26.518682",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "iitmadrasofficial_1",
+      "caption": "NIRF India Rankings 2025 number 1 engineering overall",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 1894,
+      "comments": 0,
+      "posted_at": "2025-09-04T08:13:26.518682",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "iitmadrasofficial_2",
+      "caption": "Operation Sindoor message from Director Prof V Kamakoti",
+      "hashtags": [
+        "OperationSindoor",
+        "IITMadras",
+        "ViksitBharat2047"
+      ],
+      "mentions": [],
+      "likes": 1276,
+      "comments": 0,
+      "posted_at": "2025-05-23T08:13:26.518682",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "iitmadrasofficial_3",
+      "caption": "MC2+ Ignite energy accelerator launch with MoPNG",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 94,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.518682",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "iitmadrasofficial_4",
+      "caption": "CoE Winter School 2026 conference registration announcement",
+      "hashtags": [],
+      "mentions": [],
+      "likes": 149,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.518682",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.518682"
+}

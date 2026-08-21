@@ -1,0 +1,97 @@
+{
+  "username": "nykaabeauty",
+  "full_name": "Nykaa Beauty",
+  "biography": "Nykaa | Your Beauty, Our Passion",
+  "external_url": "nykaa.com",
+  "followers": 2400000,
+  "following": 310,
+  "media_count": 6800,
+  "is_business": true,
+  "ig_category": "beauty",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "nykaabeauty_0",
+      "caption": "Festive makeup tutorial",
+      "hashtags": [
+        "nykaa",
+        "makeup"
+      ],
+      "mentions": [],
+      "likes": 4100,
+      "comments": 58,
+      "posted_at": "2026-08-19T08:13:26.555768",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nykaabeauty_1",
+      "caption": "Product launch carousel",
+      "hashtags": [
+        "nykaabeauty"
+      ],
+      "mentions": [],
+      "likes": 2700,
+      "comments": 34,
+      "posted_at": "2026-08-14T08:13:26.555768",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nykaabeauty_2",
+      "caption": "Creator collab GRWM",
+      "hashtags": [
+        "nykaa",
+        "grwm"
+      ],
+      "mentions": [],
+      "likes": 8900,
+      "comments": 121,
+      "posted_at": "2026-08-07T08:13:26.555768",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nykaabeauty_3",
+      "caption": "Skincare routine guide",
+      "hashtags": [
+        "nykaa",
+        "skincare"
+      ],
+      "mentions": [],
+      "likes": 1900,
+      "comments": 21,
+      "posted_at": "2026-07-29T08:13:26.555768",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "nykaabeauty_4",
+      "caption": "Sale announcement reel",
+      "hashtags": [
+        "nykaa",
+        "pinksale"
+      ],
+      "mentions": [],
+      "likes": 5400,
+      "comments": 74,
+      "posted_at": "2026-07-21T08:13:26.555768",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.555768"
+}

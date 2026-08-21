@@ -1,0 +1,44 @@
+{
+  "education": [
+    "saveethaclg",
+    "ktr_campus",
+    "smvec_official",
+    "iitmadrasofficial"
+  ],
+  "apparel": [
+    "anukriti.studio",
+    "silver_lady.in",
+    "thelegendsaravanastores",
+    "myzudio",
+    "hm",
+    "fabindiaofficial"
+  ],
+  "food": [
+    "annesbakes.py",
+    "cookdtv",
+    "zaitoonindia",
+    "swiggyindia",
+    "zomato"
+  ],
+  "beverage": [
+    "kinleyind",
+    "bisleri",
+    "aquafinaindia",
+    "reddotdrinks"
+  ],
+  "sportswear": [
+    "nike",
+    "adidas",
+    "puma",
+    "skechers",
+    "one8",
+    "walkaroo_india",
+    "campusshoes"
+  ],
+  "beauty": [
+    "sephora",
+    "rarebeauty",
+    "nykaabeauty",
+    "mamaearth.in"
+  ]
+}

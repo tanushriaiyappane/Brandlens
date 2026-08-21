@@ -1,0 +1,96 @@
+{
+  "username": "adidas",
+  "full_name": "adidas",
+  "biography": "adidas | Impossible Is Nothing",
+  "external_url": "adidas.com",
+  "followers": 28900000,
+  "following": 1180,
+  "media_count": 4200,
+  "is_business": true,
+  "ig_category": "sportswear",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "adidas_0",
+      "caption": "Football boot launch campaign",
+      "hashtags": [
+        "adidas",
+        "impossibleisnothing"
+      ],
+      "mentions": [],
+      "likes": 34000,
+      "comments": 210,
+      "posted_at": "2026-08-18T08:13:26.541060",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "adidas_1",
+      "caption": "Athlete signature drop",
+      "hashtags": [
+        "adidas",
+        "originals"
+      ],
+      "mentions": [],
+      "likes": 52000,
+      "comments": 340,
+      "posted_at": "2026-08-13T08:13:26.542126",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "adidas_2",
+      "caption": "Originals lifestyle carousel",
+      "hashtags": [
+        "adidasoriginals"
+      ],
+      "mentions": [],
+      "likes": 21000,
+      "comments": 130,
+      "posted_at": "2026-08-07T08:13:26.542126",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "adidas_3",
+      "caption": "Running collection reveal",
+      "hashtags": [
+        "adidasrunning"
+      ],
+      "mentions": [],
+      "likes": 67000,
+      "comments": 410,
+      "posted_at": "2026-08-02T08:13:26.542126",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "adidas_4",
+      "caption": "Sustainability campaign",
+      "hashtags": [
+        "adidas",
+        "endplasticwaste"
+      ],
+      "mentions": [],
+      "likes": 29000,
+      "comments": 180,
+      "posted_at": "2026-07-26T08:13:26.542126",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.541060"
+}

@@ -1,0 +1,110 @@
+{
+  "username": "ktr_campus",
+  "full_name": "SRM University - SRMIST",
+  "biography": "SRM University - SRMIST | KTR - RMP - VDP - TRP - AP | Academic Updates | Campus Life & Events | Placements & Student Success",
+  "external_url": null,
+  "followers": 44800,
+  "following": 15,
+  "media_count": 704,
+  "is_business": true,
+  "ig_category": "education",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "ktr_campus_0",
+      "caption": "Onam Celebration 2026 Daddy is Coming Da teaser",
+      "hashtags": [
+        "SRMKTR",
+        "Onam2026",
+        "DaddyIsComingDa",
+        "OnamCelebration",
+        "ComingSoon"
+      ],
+      "mentions": [],
+      "likes": 1642,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.515972",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "ktr_campus_1",
+      "caption": "SRM Paarivendhar Pongal Celebration 2026",
+      "hashtags": [
+        "srmuniversity",
+        "srmpongal",
+        "paarivendhar"
+      ],
+      "mentions": [],
+      "likes": 3071,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.515972",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "ktr_campus_2",
+      "caption": "Thalapathy Kacheri at Robo Fest SRM KTR",
+      "hashtags": [
+        "srmkattankulathur",
+        "srmktr",
+        "srmuniversity",
+        "srmcollege"
+      ],
+      "mentions": [],
+      "likes": 3981,
+      "comments": 3,
+      "posted_at": "2026-08-20T08:13:26.515972",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "ktr_campus_3",
+      "caption": "Nayanthara and Kavin visit SRM Trichy campus",
+      "hashtags": [
+        "srmtrichy",
+        "srmuniversity",
+        "nayanthara",
+        "kavin",
+        "srmtrp"
+      ],
+      "mentions": [],
+      "likes": 1603,
+      "comments": 0,
+      "posted_at": "2026-08-20T08:13:26.515972",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "ktr_campus_4",
+      "caption": "Kavin and Nayanthara star-studded welcome SRM Trichy collab",
+      "hashtags": [
+        "srmist",
+        "srmuniversity",
+        "trendingreels",
+        "kavin",
+        "nayantharaa"
+      ],
+      "mentions": [],
+      "likes": 0,
+      "comments": 2,
+      "posted_at": "2026-08-20T08:13:26.515972",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.515972"
+}

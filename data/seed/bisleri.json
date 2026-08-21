@@ -1,0 +1,96 @@
+{
+  "username": "bisleri",
+  "full_name": "Bisleri",
+  "biography": "Bisleri | India's most trusted water",
+  "external_url": "bisleri.com",
+  "followers": 148000,
+  "following": 22,
+  "media_count": 1100,
+  "is_business": true,
+  "ig_category": "beverage",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "bisleri_0",
+      "caption": "Purity process explainer",
+      "hashtags": [
+        "bisleri",
+        "purewater"
+      ],
+      "mentions": [],
+      "likes": 2400,
+      "comments": 31,
+      "posted_at": "2026-08-17T08:13:26.551692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "bisleri_1",
+      "caption": "Summer hydration carousel",
+      "hashtags": [
+        "bisleri",
+        "hydration"
+      ],
+      "mentions": [],
+      "likes": 1800,
+      "comments": 22,
+      "posted_at": "2026-08-09T08:13:26.551692",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "bisleri_2",
+      "caption": "Brand film campaign",
+      "hashtags": [
+        "bisleri"
+      ],
+      "mentions": [],
+      "likes": 5600,
+      "comments": 78,
+      "posted_at": "2026-08-02T08:13:26.551692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "bisleri_3",
+      "caption": "Sustainability bottle recycling",
+      "hashtags": [
+        "bisleri",
+        "recycle"
+      ],
+      "mentions": [],
+      "likes": 1200,
+      "comments": 14,
+      "posted_at": "2026-07-24T08:13:26.551692",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "bisleri_4",
+      "caption": "Festival hydration reel",
+      "hashtags": [
+        "bisleri"
+      ],
+      "mentions": [],
+      "likes": 3100,
+      "comments": 41,
+      "posted_at": "2026-07-15T08:13:26.551692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.551692"
+}

@@ -1,0 +1,14 @@
+.env
+.env.*
+*.session
+session-*
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.vite/
+backend/cache/
+*.log
+.vscode/
+.idea/

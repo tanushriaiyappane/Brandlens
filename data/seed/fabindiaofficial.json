@@ -1,0 +1,97 @@
+{
+  "username": "fabindiaofficial",
+  "full_name": "Fabindia",
+  "biography": "Fabindia | Celebrating India's craft heritage",
+  "external_url": "fabindia.com",
+  "followers": 680000,
+  "following": 74,
+  "media_count": 3100,
+  "is_business": true,
+  "ig_category": "apparel",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "fabindiaofficial_0",
+      "caption": "Handloom collection carousel",
+      "hashtags": [
+        "fabindia",
+        "handloom"
+      ],
+      "mentions": [],
+      "likes": 4800,
+      "comments": 62,
+      "posted_at": "2026-08-16T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "fabindiaofficial_1",
+      "caption": "Artisan story reel",
+      "hashtags": [
+        "fabindia",
+        "craft"
+      ],
+      "mentions": [],
+      "likes": 2900,
+      "comments": 34,
+      "posted_at": "2026-08-08T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "fabindiaofficial_2",
+      "caption": "Festive collection launch",
+      "hashtags": [
+        "fabindia",
+        "festive"
+      ],
+      "mentions": [],
+      "likes": 7600,
+      "comments": 98,
+      "posted_at": "2026-08-01T08:13:26.566453",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "fabindiaofficial_3",
+      "caption": "Home decor range",
+      "hashtags": [
+        "fabindia",
+        "home"
+      ],
+      "mentions": [],
+      "likes": 2100,
+      "comments": 24,
+      "posted_at": "2026-07-23T08:13:26.566453",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "fabindiaofficial_4",
+      "caption": "Sustainable fashion film",
+      "hashtags": [
+        "fabindia"
+      ],
+      "mentions": [],
+      "likes": 5300,
+      "comments": 71,
+      "posted_at": "2026-07-14T08:13:26.566453",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.559953"
+}

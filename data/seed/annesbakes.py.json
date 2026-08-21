@@ -1,0 +1,116 @@
+{
+  "username": "annesbakes.py",
+  "full_name": "Anne's Bakes Py",
+  "biography": "Anne's Bakes Py | Pondicherry | Customized Cakes and Brownies | Dessert tubs | Homebaker | FSSAI registered",
+  "external_url": null,
+  "followers": 801,
+  "following": 1378,
+  "media_count": 178,
+  "is_business": true,
+  "ig_category": "food",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "annesbakes.py_0",
+      "caption": "Valentine's Day combo offer collab",
+      "hashtags": [
+        "vjrajibrindha",
+        "valentinesday",
+        "offers",
+        "annesbakes",
+        "homemadecakes"
+      ],
+      "mentions": [],
+      "likes": 0,
+      "comments": 0,
+      "posted_at": "2026-02-13T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "annesbakes.py_1",
+      "caption": "Christmas season plum cakes closing date",
+      "hashtags": [
+        "bestcakesinpy",
+        "plumcakes",
+        "teacake",
+        "brownies",
+        "christmascakes"
+      ],
+      "mentions": [],
+      "likes": 6,
+      "comments": 0,
+      "posted_at": "2025-12-26T08:13:26.530313",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "annesbakes.py_2",
+      "caption": "Christmas plum cakes launch egg and eggless options",
+      "hashtags": [
+        "pondicherrybakes",
+        "pondicherrybestplumcakes",
+        "yulelogcake",
+        "teacake",
+        "fruitplum",
+        "rumplum"
+      ],
+      "mentions": [],
+      "likes": 2,
+      "comments": 0,
+      "posted_at": "2025-11-21T08:13:26.530313",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "annesbakes.py_3",
+      "caption": "Baker introduction Vishnupriya Pondicherry home baker",
+      "hashtags": [
+        "HomeBaker",
+        "WomenWhoBake",
+        "PondicherryEats",
+        "BakersOfInstagram",
+        "BakingLove",
+        "EntrepreneurLife",
+        "HandmadeWithLove",
+        "SmallBizSupport"
+      ],
+      "mentions": [],
+      "likes": 128,
+      "comments": 0,
+      "posted_at": "2026-03-28T08:13:26.530313",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "annesbakes.py_4",
+      "caption": "Valentine's Day special hampers pricing",
+      "hashtags": [
+        "trendingvalentinesdaycombo",
+        "pondicherry",
+        "valentinesday",
+        "lovemonth"
+      ],
+      "mentions": [],
+      "likes": 9,
+      "comments": 0,
+      "posted_at": "2026-02-12T08:13:26.530313",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.529565"
+}

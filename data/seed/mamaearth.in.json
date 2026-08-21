@@ -1,0 +1,97 @@
+{
+  "username": "mamaearth.in",
+  "full_name": "Mamaearth",
+  "biography": "Mamaearth | Goodness Inside | Toxin-free beauty",
+  "external_url": "mamaearth.in",
+  "followers": 1100000,
+  "following": 190,
+  "media_count": 4300,
+  "is_business": true,
+  "ig_category": "beauty",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "mamaearth.in_0",
+      "caption": "Onion hair oil demo",
+      "hashtags": [
+        "mamaearth",
+        "haircare"
+      ],
+      "mentions": [],
+      "likes": 2900,
+      "comments": 38,
+      "posted_at": "2026-08-17T08:13:26.558780",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "mamaearth.in_1",
+      "caption": "Ingredient transparency carousel",
+      "hashtags": [
+        "mamaearth",
+        "natural"
+      ],
+      "mentions": [],
+      "likes": 1700,
+      "comments": 19,
+      "posted_at": "2026-08-10T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "mamaearth.in_2",
+      "caption": "Customer transformation story",
+      "hashtags": [
+        "mamaearth"
+      ],
+      "mentions": [],
+      "likes": 6200,
+      "comments": 84,
+      "posted_at": "2026-08-03T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "mamaearth.in_3",
+      "caption": "New launch feature",
+      "hashtags": [
+        "mamaearth",
+        "skincare"
+      ],
+      "mentions": [],
+      "likes": 1300,
+      "comments": 15,
+      "posted_at": "2026-07-25T08:13:26.559953",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "mamaearth.in_4",
+      "caption": "Sustainability plantgoodness",
+      "hashtags": [
+        "mamaearth",
+        "plantgoodness"
+      ],
+      "mentions": [],
+      "likes": 3800,
+      "comments": 49,
+      "posted_at": "2026-07-17T08:13:26.559953",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.558780"
+}

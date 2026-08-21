@@ -1,0 +1,111 @@
+{
+  "username": "saveethaclg",
+  "full_name": "Saveetha Institute of Medical and Science",
+  "biography": "Saveetha Institute of Medical and Science | Classic shots of Saveetha | If you're a Saveethavian just follow up",
+  "external_url": null,
+  "followers": 216,
+  "following": 12,
+  "media_count": 5,
+  "is_business": true,
+  "ig_category": "education",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "saveethaclg_0",
+      "caption": "SCAD Saveetha College of Architecture and Design building",
+      "hashtags": [
+        "saveetha",
+        "saveethauniversity",
+        "saveethaengineeringcollege",
+        "saveethamedicalcollege",
+        "saveethamemes"
+      ],
+      "mentions": [],
+      "likes": 50,
+      "comments": 0,
+      "posted_at": "2023-07-14T08:13:26.501135",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "saveethaclg_1",
+      "caption": "AHS Building Saveetha College of Physiotherapy",
+      "hashtags": [
+        "saveetha",
+        "saveethauniversity",
+        "saveethamedicalcollege",
+        "saveethacollegeofoccupationaltherapy"
+      ],
+      "mentions": [],
+      "likes": 37,
+      "comments": 0,
+      "posted_at": "2023-07-14T08:13:26.501135",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "saveethaclg_2",
+      "caption": "Saveetha University aerial campus view",
+      "hashtags": [
+        "saveethamedicalcollege",
+        "saveethamemes",
+        "saveetha",
+        "saveethauniversity",
+        "saveethaengineeringcollege"
+      ],
+      "mentions": [],
+      "likes": 46,
+      "comments": 0,
+      "posted_at": "2023-07-07T08:13:26.501135",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "saveethaclg_3",
+      "caption": "Saveetha College of Physiotherapy campus building",
+      "hashtags": [
+        "saveethamedicalcollege",
+        "saveethamemes",
+        "saveetha",
+        "saveethauniversity"
+      ],
+      "mentions": [],
+      "likes": 43,
+      "comments": 0,
+      "posted_at": "2023-07-07T08:13:26.501135",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "saveethaclg_4",
+      "caption": "Saveetha Engineering College campus building",
+      "hashtags": [
+        "saveethamedicalcollege",
+        "saveethamemes",
+        "saveethaengineeringcollege",
+        "saveetha",
+        "saveethauniversity"
+      ],
+      "mentions": [],
+      "likes": 41,
+      "comments": 0,
+      "posted_at": "2023-07-07T08:13:26.501135",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "extracted",
+  "fetched_at": "2026-08-21T08:13:26.501135"
+}

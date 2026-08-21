@@ -1,0 +1,96 @@
+{
+  "username": "skechers",
+  "full_name": "Skechers",
+  "biography": "Skechers | Comfort Technology Company",
+  "external_url": "skechers.com",
+  "followers": 2100000,
+  "following": 420,
+  "media_count": 5100,
+  "is_business": true,
+  "ig_category": "sportswear",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "skechers_0",
+      "caption": "Slip-ins hands free launch",
+      "hashtags": [
+        "skechers",
+        "slipins"
+      ],
+      "mentions": [],
+      "likes": 3400,
+      "comments": 41,
+      "posted_at": "2026-08-17T08:13:26.544335",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "skechers_1",
+      "caption": "Walking shoe comfort feature",
+      "hashtags": [
+        "skechers",
+        "comfort"
+      ],
+      "mentions": [],
+      "likes": 2800,
+      "comments": 28,
+      "posted_at": "2026-08-10T08:13:26.544335",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "skechers_2",
+      "caption": "Celebrity collab announcement",
+      "hashtags": [
+        "skechers"
+      ],
+      "mentions": [],
+      "likes": 5100,
+      "comments": 67,
+      "posted_at": "2026-08-03T08:13:26.544335",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "skechers_3",
+      "caption": "Kids collection carousel",
+      "hashtags": [
+        "skecherskids"
+      ],
+      "mentions": [],
+      "likes": 2200,
+      "comments": 19,
+      "posted_at": "2026-07-27T08:13:26.544335",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "skechers_4",
+      "caption": "Arch fit technology explainer",
+      "hashtags": [
+        "skechers",
+        "archfit"
+      ],
+      "mentions": [],
+      "likes": 4300,
+      "comments": 52,
+      "posted_at": "2026-07-19T08:13:26.544335",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.544335"
+}

@@ -1,0 +1,97 @@
+{
+  "username": "reddotdrinks",
+  "full_name": "Paper Boat",
+  "biography": "Paper Boat | Drinks and Memories",
+  "external_url": "paperboatdrinks.com",
+  "followers": 214000,
+  "following": 41,
+  "media_count": 1420,
+  "is_business": true,
+  "ig_category": "beverage",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "reddotdrinks_0",
+      "caption": "Nostalgia campaign film",
+      "hashtags": [
+        "paperboat",
+        "memories"
+      ],
+      "mentions": [],
+      "likes": 6800,
+      "comments": 92,
+      "posted_at": "2026-08-16T08:13:26.555768",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "reddotdrinks_1",
+      "caption": "New flavour launch carousel",
+      "hashtags": [
+        "paperboat"
+      ],
+      "mentions": [],
+      "likes": 3200,
+      "comments": 44,
+      "posted_at": "2026-08-08T08:13:26.555768",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "reddotdrinks_2",
+      "caption": "Childhood memory storytelling",
+      "hashtags": [
+        "paperboat",
+        "nostalgia"
+      ],
+      "mentions": [],
+      "likes": 9400,
+      "comments": 138,
+      "posted_at": "2026-07-31T08:13:26.555768",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "reddotdrinks_3",
+      "caption": "Festive gifting pack",
+      "hashtags": [
+        "paperboat",
+        "festive"
+      ],
+      "mentions": [],
+      "likes": 2600,
+      "comments": 31,
+      "posted_at": "2026-07-22T08:13:26.555768",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "reddotdrinks_4",
+      "caption": "Regional flavour reel",
+      "hashtags": [
+        "paperboat",
+        "india"
+      ],
+      "mentions": [],
+      "likes": 5100,
+      "comments": 68,
+      "posted_at": "2026-07-13T08:13:26.555768",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.555768"
+}

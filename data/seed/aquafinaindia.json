@@ -1,0 +1,96 @@
+{
+  "username": "aquafinaindia",
+  "full_name": "Aquafina India",
+  "biography": "Aquafina | Pure Hydration",
+  "external_url": null,
+  "followers": 62000,
+  "following": 9,
+  "media_count": 480,
+  "is_business": true,
+  "ig_category": "beverage",
+  "is_verified": false,
+  "is_private": false,
+  "profile_pic_url": null,
+  "posts": [
+    {
+      "shortcode": "aquafinaindia_0",
+      "caption": "Fashion week partnership",
+      "hashtags": [
+        "aquafina",
+        "purity"
+      ],
+      "mentions": [],
+      "likes": 890,
+      "comments": 11,
+      "posted_at": "2026-08-14T08:13:26.551692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "aquafinaindia_1",
+      "caption": "Hydration reminder carousel",
+      "hashtags": [
+        "aquafina"
+      ],
+      "mentions": [],
+      "likes": 540,
+      "comments": 6,
+      "posted_at": "2026-08-03T08:13:26.551692",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "aquafinaindia_2",
+      "caption": "Summer campaign film",
+      "hashtags": [
+        "aquafina",
+        "summer"
+      ],
+      "mentions": [],
+      "likes": 1600,
+      "comments": 24,
+      "posted_at": "2026-07-26T08:13:26.551692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "aquafinaindia_3",
+      "caption": "Product range feature",
+      "hashtags": [
+        "aquafina"
+      ],
+      "mentions": [],
+      "likes": 410,
+      "comments": 4,
+      "posted_at": "2026-07-17T08:13:26.551692",
+      "is_video": false,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    },
+    {
+      "shortcode": "aquafinaindia_4",
+      "caption": "Athlete hydration collab",
+      "hashtags": [
+        "aquafina",
+        "sports"
+      ],
+      "mentions": [],
+      "likes": 1100,
+      "comments": 16,
+      "posted_at": "2026-07-09T08:13:26.551692",
+      "is_video": true,
+      "video_views": null,
+      "image_url": null,
+      "location": null
+    }
+  ],
+  "source": "estimated",
+  "fetched_at": "2026-08-21T08:13:26.551692"
+}
